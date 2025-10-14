@@ -48,6 +48,4 @@ for line in f:
 db.commit();
 f.close();
 
-cursor.execute("SELECT * FROM hotels");
-for x in cursor.fetchall():
-    print(x);
+
