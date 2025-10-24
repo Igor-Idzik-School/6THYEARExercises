@@ -20,15 +20,15 @@ past_rank integer NOT NULL)""");
 #------------------------------------------------------------------#
 #Functions
 def addLine(mid,hotel,location,country,region,company,score,rank,rooms,theme,year,twtwone,past_rank):
-    cursor.execute("""INSERT INTO hotels(id,hotel,location,country,region,company,score,rank,rooms,theme,year,'2021',past_rank)
+    cursor.execute("""INSERT OR REPLACE INTO hotels(id,hotel,location,country,region,company,score,rank,rooms,theme,year,'2021',past_rank)
     VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)""",(mid,hotel,location,country,region,company,score,rank,rooms,theme,year,twtwone,past_rank));
     db.commit();
 
 #Get Values from top_hotels, skip first header line, get each value and put into each
 f = open("top_hotels.csv","r");
-mid = -1;
+mid = 0;
 for line in f:
-    if mid != -1:
+    if mid != 0:
         sl = line.split(","); #each individual element from the columns
         hotel = sl[0];
         location = sl[1];
@@ -47,5 +47,10 @@ for line in f:
     mid += 1;
 db.commit();
 f.close();
+print("Complete!");
+
+
+
+
 
 

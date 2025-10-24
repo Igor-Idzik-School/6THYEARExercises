@@ -11,7 +11,7 @@ Hôtel Madame Rêve,Paris,France,Europe,Laurent Taïeb Group,98.73,9,82,Contemporar
 Rosewood Villa Magna,Madrid,Spain,Europe,RLH Properties,98.67,10,154,Contemporary ,1972,0,0
 The Oberoi New Delhi,New Delhi,India,Southeast Asia,The Oberoi Group,98.67,10,220,Contemporary ,1965,1,10
 The Oberoi Udaivilas,Udaipur,India,Southeast Asia,The Oberoi Group,98.58,12,87,Palace,2007,1,8
-"Mandapa, a Ritz-Carlton Reserve",Bali,Indonesia,Southeast Asia,Marriott International,98.31,13,60,Nature,2015,1,80
+Mandapa. a Ritz-Carlton Reserve,Bali,Indonesia,Southeast Asia,Marriott International,98.31,13,60,Nature,2015,1,80
 Wilderness Safaris Bisate Lodge,Musanze,Rwanda,Africa,Wilderness Safaris,98.29,14,6,Safari,2017,0,0
 Portrait Firenze,Florence,Italy,Europe,Lungarno Collection,98.25,15,37,Boutique ,2014,0,0
 Raffles Istanbul,Istanbul,Turkey,Middle East,Accor,97.72,16,136,Contemporary ,2014,1,47
@@ -40,7 +40,7 @@ Raffles Grand Hotel d'Angkor,Siem Reap,Cambodia,Southeast Asia,Lodgis Hospitalit
 Nihi Sumba,Sumba,Indonesia,Southeast Asia,Christopher Burch,97.33,37,28,Beachfront,2001,1,36
 La Réserve Paris,Paris,France,Europe,La Réserve Hotels,97.26,40,40,Palace,1854,0,0
 Hotel de la Ville,Rome,Italy,Europe,Rocco Forte Hotels,97.17,41,104,Palace,1921,0,0
-Il San Pietro di Positano,Positano,Italy,Europe,"Virginia Attanasio, Carlo and Vito Cinque",97.12,42,57,Coastal,1970,0,0
+Il San Pietro di Positano,Positano,Italy,Europe,Virginia Attanasio. Carlo and Vito Cinque,97.12,42,57,Coastal,1970,0,0
 Six Senses Yao Noi,Koh Yao Noi,Thailand,Southeast Asia,InterContinental Hotels Group,97.07,43,56,Beachfront,2007,0,0
 Finca Cortesin Hotel Golf & Spa,Málaga,Spain,Europe,Finca Cortesin,96.97,44,67,Countryside,2009,1,100
 Secret Bay,Portsmouth,Dominica,Caribbean,Gregor Nassief,96.97,45,10,Coastal,2011,0,0
@@ -69,8 +69,8 @@ Palm Island Resort,Palm Island,Saint Vincent and the Grenadines,Caribbean,James 
 Hotel Savoy,Florence,Italy,Europe,Rocco Forte Hotels,96.47,68,80,Contemporary ,1893,0,0
 Rambagh Palace,Jaipur,India,Southeast Asia,India Hotels Company Limited,96.44,69,78,Palace,1835,1,88
 Curtain Bluff,Saint John's,Antigua,Caribbean,Hulford family,96.44,69,72,Beachfront,1962,0,0
-"Morrison House Old Town Alexandria, Autograph Collection",Alexandria,United States,North America,Marriott International,96.42,71,45,Contemporary ,1864,0,0
-"The Lytle Park Hotel, Autograph Collection",Cincinnati,United States,North America,Marriott International,96.42,71,106,Contemporary ,2019,0,0
+Morrison House Old Town Alexandria. Autograph Collection,Alexandria,United States,North America,Marriott International,96.42,71,45,Contemporary ,1864,0,0
+The Lytle Park Hotel. Autograph Collection,Cincinnati,United States,North America,Marriott International,96.42,71,106,Contemporary ,2019,0,0
 Twin Farms,Barnard,United States,North America,Thurston Twigg-Smith,96.42,73,20,Lodge,1993,0,0
 Deer Path Inn,Lake Forest,United States,North America,Lake Forest Investments,96.4,74,55,Manor,1929,0,0
 One&Only Nyungwe House,Nyamasheke Nyungwe Forest Reserve,Rwanda,Africa,Kerzner International,96.36,75,22,Nature,2010,0,0
@@ -91,7 +91,7 @@ Grand Hotel Villa Serbelloni,Bellagio,Italy,Europe,Bucher family,96,87,95,Palace
 Le Bristol Paris,Paris,France,Europe,Oetker Collection,96,87,190,Palace,1925,1,80
 Shangri-La Bosphorus,Istanbul,Turkey,Middle East,Kerry Properties,95.9,91,186,Palace,1929,0,0
 The Palms Turks & Caicos,Grace Bay Beach,Turks and Caicos Islands,Caribbean,The Hartling Group,95.86,92,72,Beachfront,2004,0,0
-"The Lodge at Blue Sky, Auberge Resorts Collection",Park City,United States,North America,Phillips family,95.85,93,46,Lodge,2018,0,0
+The Lodge at Blue Sky. Auberge Resorts Collection,Park City,United States,North America,Phillips family,95.85,93,46,Lodge,2018,0,0
 Little Palm Island Resort & Spa,Little Torch Key,United States,North America,Noble House Hotels and Resorts,95.83,94,30,Island,1989,0,0
 Le Sirenuse,Positano,Italy,Europe,Sersale family,95.81,95,58,Coastal,1951,0,0
 andBeyond Ngorongoro Crater Lodge,Ngorongoro Conservation Area,Tanzania,Africa,andBeyond,95.8,96,30,Safari,1996,0,0
